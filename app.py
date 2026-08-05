@@ -64,7 +64,7 @@ def compress_image(image_bytes: bytes) -> str:
 
 
 # Interface utilisateur Streamlit
-st.title("Formulaire de dépôt Rhino Certification pour MCA TECHNOLOGIE")
+st.title("Formulaire de dépôt Rhino Certification pour ECO PRO CONCEPT")
 
 # Affichage des crédits disponibles
 credits_placeholder = st.empty()
